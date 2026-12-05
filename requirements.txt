@@ -1,0 +1,11 @@
+# Service / microbenchmark environment. Select a CUDA-compatible PyTorch wheel index.
+torch==2.14.0+cu132
+triton==3.8.0
+vllm==0.33.0
+transformers==5.20.2
+safetensors==0.8.0
+aiohttp==3.14.5
+numpy==2.3.5
+ninja==1.13.2
+flashinfer-python==0.7.2.post1
+nvidia-cuda-nvcc==13.2.86

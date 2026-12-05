@@ -1,0 +1,31 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "triton_version": "3.8.0",
+  "projection": "gate_up_proj",
+  "layer": 0,
+  "input_shape": [
+    1,
+    896
+  ],
+  "calls_per_round": 24,
+  "sample_rounds": 100,
+  "rows_per_program": 4,
+  "num_warps": 4,
+  "w2_matches_w1": true,
+  "check_samples": 16,
+  "max_abs_w2_vs_w1": 0.00048828125,
+  "w0_fp16": {
+    "p50_mean_us_per_call": 10.027,
+    "p95_mean_us_per_call": 10.069
+  },
+  "w1_online_dequant": {
+    "p50_mean_us_per_call": 156.245,
+    "p95_mean_us_per_call": 156.587
+  },
+  "w2_fused": {
+    "p50_mean_us_per_call": 4.992,
+    "p95_mean_us_per_call": 5.035
+  },
+  "w0_over_w2_p50": 2.009,
+  "w1_over_w2_p50": 31.299
+}

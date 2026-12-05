@@ -1,0 +1,1 @@
+vllm serve ${MODEL_DIR} --served-model-name qwen25-w4lab --host 127.0.0.1 --port 18080 --dtype float16 --tensor-parallel-size 1 --max-model-len 4096 --max-num-seqs 8 --max-num-batched-tokens 1024 --enable-chunked-prefill --kv-cache-dtype auto --kv-cache-memory-bytes 1073741824 --disable-prefix-caching --generation-config vllm 

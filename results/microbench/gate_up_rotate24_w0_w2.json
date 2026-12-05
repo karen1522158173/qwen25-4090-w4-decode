@@ -1,0 +1,27 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "projection": "gate_up_proj",
+  "input_shape": [
+    1,
+    896
+  ],
+  "layers_per_round": 24,
+  "sample_rounds": 100,
+  "rows_per_program": 4,
+  "num_warps": 4,
+  "weight_file": "artifacts/gate_up_24layers_u4_g128.safetensors",
+  "fp16_weight_mib": 399.0,
+  "u4_payload_mib": 112.21875,
+  "w2_checked_layers": 24,
+  "check_inputs_per_layer": 4,
+  "max_abs_w2_vs_w1": 0.0009765625,
+  "w0_rotate_24_layers": {
+    "p50_mean_us_per_call": 20.992,
+    "p95_mean_us_per_call": 21.035
+  },
+  "w2_rotate_24_layers": {
+    "p50_mean_us_per_call": 6.955,
+    "p95_mean_us_per_call": 6.997
+  },
+  "w0_over_w2_p50": 3.018
+}

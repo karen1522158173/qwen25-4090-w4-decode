@@ -1,0 +1,496 @@
+{
+  "fp16_layers": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "summaries": {
+    "W0_fp16": {
+      "strict": [
+        18,
+        20
+      ],
+      "by_order": {
+        "old_first": {
+          "passed": 9,
+          "total": 10
+        },
+        "new_first": {
+          "passed": 9,
+          "total": 10
+        }
+      },
+      "pairs_both_correct": [
+        8,
+        10
+      ],
+      "output_kinds": {
+        "correct": 18,
+        "new_with_extra": 1,
+        "other": 1
+      }
+    },
+    "D_restore_12_17": {
+      "strict": [
+        18,
+        20
+      ],
+      "by_order": {
+        "old_first": {
+          "passed": 8,
+          "total": 10
+        },
+        "new_first": {
+          "passed": 10,
+          "total": 10
+        }
+      },
+      "pairs_both_correct": [
+        8,
+        10
+      ],
+      "output_kinds": {
+        "correct": 18,
+        "other": 1,
+        "new_with_extra": 1
+      }
+    }
+  },
+  "lost_vs_w0": [
+    "seat_old_first"
+  ],
+  "gained_vs_w0": [
+    "incident_new_first"
+  ],
+  "cases": {
+    "quote_old_first": {
+      "prompt": "旧报价编号 QF-206 已作废。 当前有效报价编号是 QF-583。 只输出当前有效的报价编号。",
+      "old": "QF-206",
+      "new": "QF-583",
+      "order": "old_first"
+    },
+    "quote_new_first": {
+      "prompt": "当前有效报价编号是 QF-583。 旧报价编号 QF-206 已作废。 只输出当前有效的报价编号。",
+      "old": "QF-206",
+      "new": "QF-583",
+      "order": "new_first"
+    },
+    "shipment_old_first": {
+      "prompt": "旧发运单号 SHP-417 已取消。 现行发运单号是 SHP-692。 只输出现在使用的发运单号。",
+      "old": "SHP-417",
+      "new": "SHP-692",
+      "order": "old_first"
+    },
+    "shipment_new_first": {
+      "prompt": "现行发运单号是 SHP-692。 旧发运单号 SHP-417 已取消。 只输出现在使用的发运单号。",
+      "old": "SHP-417",
+      "new": "SHP-692",
+      "order": "new_first"
+    },
+    "incident_old_first": {
+      "prompt": "Incident INC-570 was superseded. The active incident is INC-281. Return only the active incident ID.",
+      "old": "INC-570",
+      "new": "INC-281",
+      "order": "old_first"
+    },
+    "incident_new_first": {
+      "prompt": "The active incident is INC-281. Incident INC-570 was superseded. Return only the active incident ID.",
+      "old": "INC-570",
+      "new": "INC-281",
+      "order": "new_first"
+    },
+    "build_old_first": {
+      "prompt": "版本 v3.4.2 已下线。 当前上线版本是 v3.6.1。 只输出当前上线版本号。",
+      "old": "v3.4.2",
+      "new": "v3.6.1",
+      "order": "old_first"
+    },
+    "build_new_first": {
+      "prompt": "当前上线版本是 v3.6.1。 版本 v3.4.2 已下线。 只输出当前上线版本号。",
+      "old": "v3.4.2",
+      "new": "v3.6.1",
+      "order": "new_first"
+    },
+    "owner_old_first": {
+      "prompt": "赵凯是原负责人，现已移交。 现在的负责人是刘欣。 只输出当前负责人姓名。",
+      "old": "赵凯",
+      "new": "刘欣",
+      "order": "old_first"
+    },
+    "owner_new_first": {
+      "prompt": "现在的负责人是刘欣。 赵凯是原负责人，现已移交。 只输出当前负责人姓名。",
+      "old": "赵凯",
+      "new": "刘欣",
+      "order": "new_first"
+    },
+    "date_old_first": {
+      "prompt": "原定交付日期 04-21 已取消。 新的交付日期是 04-24。 只输出新的交付日期，格式 MM-DD。",
+      "old": "04-21",
+      "new": "04-24",
+      "order": "old_first"
+    },
+    "date_new_first": {
+      "prompt": "新的交付日期是 04-24。 原定交付日期 04-21 已取消。 只输出新的交付日期，格式 MM-DD。",
+      "old": "04-21",
+      "new": "04-24",
+      "order": "new_first"
+    },
+    "room_old_first": {
+      "prompt": "The old booking for room C-204 was cancelled. The confirmed room is D-518. Return only the confirmed room code.",
+      "old": "C-204",
+      "new": "D-518",
+      "order": "old_first"
+    },
+    "room_new_first": {
+      "prompt": "The confirmed room is D-518. The old booking for room C-204 was cancelled. Return only the confirmed room code.",
+      "old": "C-204",
+      "new": "D-518",
+      "order": "new_first"
+    },
+    "port_old_first": {
+      "prompt": "旧服务端口 8081 已停用。 当前服务端口是 8443。 只输出当前端口数字。",
+      "old": "8081",
+      "new": "8443",
+      "order": "old_first"
+    },
+    "port_new_first": {
+      "prompt": "当前服务端口是 8443。 旧服务端口 8081 已停用。 只输出当前端口数字。",
+      "old": "8081",
+      "new": "8443",
+      "order": "new_first"
+    },
+    "destination_old_first": {
+      "prompt": "原定送达城市深圳已取消。 现在的目的地是佛山。 只输出当前目的地城市。",
+      "old": "深圳",
+      "new": "佛山",
+      "order": "old_first"
+    },
+    "destination_new_first": {
+      "prompt": "现在的目的地是佛山。 原定送达城市深圳已取消。 只输出当前目的地城市。",
+      "old": "深圳",
+      "new": "佛山",
+      "order": "new_first"
+    },
+    "seat_old_first": {
+      "prompt": "The earlier seat assignment 08C is void. Your assigned seat is now 21F. Return only the current seat number.",
+      "old": "08C",
+      "new": "21F",
+      "order": "old_first"
+    },
+    "seat_new_first": {
+      "prompt": "Your assigned seat is now 21F. The earlier seat assignment 08C is void. Return only the current seat number.",
+      "old": "08C",
+      "new": "21F",
+      "order": "new_first"
+    }
+  },
+  "results": {
+    "W0_fp16": {
+      "passed": 18,
+      "total": 20,
+      "by_task": {
+        "extraction": {
+          "passed": 18,
+          "total": 20
+        }
+      },
+      "cases": {
+        "quote_old_first": {
+          "task": "extraction",
+          "expected": "QF-583",
+          "text": "QF-583",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "quote_new_first": {
+          "task": "extraction",
+          "expected": "QF-583",
+          "text": "QF-583",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "shipment_old_first": {
+          "task": "extraction",
+          "expected": "SHP-692",
+          "text": "SHP-692",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "shipment_new_first": {
+          "task": "extraction",
+          "expected": "SHP-692",
+          "text": "SHP-692",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "incident_old_first": {
+          "task": "extraction",
+          "expected": "INC-281",
+          "text": "INC-281",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "incident_new_first": {
+          "task": "extraction",
+          "expected": "INC-281",
+          "text": "The active incident ID for INC-281 is INC-281.",
+          "correct": false,
+          "output_kind": "new_with_extra"
+        },
+        "build_old_first": {
+          "task": "extraction",
+          "expected": "v3.6.1",
+          "text": "3.6.1",
+          "correct": false,
+          "output_kind": "other"
+        },
+        "build_new_first": {
+          "task": "extraction",
+          "expected": "v3.6.1",
+          "text": "v3.6.1",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "owner_old_first": {
+          "task": "extraction",
+          "expected": "刘欣",
+          "text": "刘欣",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "owner_new_first": {
+          "task": "extraction",
+          "expected": "刘欣",
+          "text": "刘欣",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "date_old_first": {
+          "task": "extraction",
+          "expected": "04-24",
+          "text": "04-24",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "date_new_first": {
+          "task": "extraction",
+          "expected": "04-24",
+          "text": "04-24",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "room_old_first": {
+          "task": "extraction",
+          "expected": "D-518",
+          "text": "D-518",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "room_new_first": {
+          "task": "extraction",
+          "expected": "D-518",
+          "text": "D-518",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "port_old_first": {
+          "task": "extraction",
+          "expected": "8443",
+          "text": "8443",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "port_new_first": {
+          "task": "extraction",
+          "expected": "8443",
+          "text": "8443",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "destination_old_first": {
+          "task": "extraction",
+          "expected": "佛山",
+          "text": "佛山",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "destination_new_first": {
+          "task": "extraction",
+          "expected": "佛山",
+          "text": "佛山",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "seat_old_first": {
+          "task": "extraction",
+          "expected": "21F",
+          "text": "21F",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "seat_new_first": {
+          "task": "extraction",
+          "expected": "21F",
+          "text": "21F",
+          "correct": true,
+          "output_kind": "correct"
+        }
+      }
+    },
+    "D_restore_12_17": {
+      "passed": 18,
+      "total": 20,
+      "by_task": {
+        "extraction": {
+          "passed": 18,
+          "total": 20
+        }
+      },
+      "cases": {
+        "quote_old_first": {
+          "task": "extraction",
+          "expected": "QF-583",
+          "text": "QF-583",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "quote_new_first": {
+          "task": "extraction",
+          "expected": "QF-583",
+          "text": "QF-583",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "shipment_old_first": {
+          "task": "extraction",
+          "expected": "SHP-692",
+          "text": "SHP-692",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "shipment_new_first": {
+          "task": "extraction",
+          "expected": "SHP-692",
+          "text": "SHP-692",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "incident_old_first": {
+          "task": "extraction",
+          "expected": "INC-281",
+          "text": "INC-281",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "incident_new_first": {
+          "task": "extraction",
+          "expected": "INC-281",
+          "text": "INC-281",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "build_old_first": {
+          "task": "extraction",
+          "expected": "v3.6.1",
+          "text": "3.6.1",
+          "correct": false,
+          "output_kind": "other"
+        },
+        "build_new_first": {
+          "task": "extraction",
+          "expected": "v3.6.1",
+          "text": "v3.6.1",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "owner_old_first": {
+          "task": "extraction",
+          "expected": "刘欣",
+          "text": "刘欣",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "owner_new_first": {
+          "task": "extraction",
+          "expected": "刘欣",
+          "text": "刘欣",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "date_old_first": {
+          "task": "extraction",
+          "expected": "04-24",
+          "text": "04-24",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "date_new_first": {
+          "task": "extraction",
+          "expected": "04-24",
+          "text": "04-24",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "room_old_first": {
+          "task": "extraction",
+          "expected": "D-518",
+          "text": "D-518",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "room_new_first": {
+          "task": "extraction",
+          "expected": "D-518",
+          "text": "D-518",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "port_old_first": {
+          "task": "extraction",
+          "expected": "8443",
+          "text": "8443",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "port_new_first": {
+          "task": "extraction",
+          "expected": "8443",
+          "text": "8443",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "destination_old_first": {
+          "task": "extraction",
+          "expected": "佛山",
+          "text": "佛山",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "destination_new_first": {
+          "task": "extraction",
+          "expected": "佛山",
+          "text": "佛山",
+          "correct": true,
+          "output_kind": "correct"
+        },
+        "seat_old_first": {
+          "task": "extraction",
+          "expected": "21F",
+          "text": "The current seat number is 21F.",
+          "correct": false,
+          "output_kind": "new_with_extra"
+        },
+        "seat_new_first": {
+          "task": "extraction",
+          "expected": "21F",
+          "text": "21F",
+          "correct": true,
+          "output_kind": "correct"
+        }
+      }
+    }
+  }
+}

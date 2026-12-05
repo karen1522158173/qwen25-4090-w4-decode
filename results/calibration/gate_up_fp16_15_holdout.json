@@ -1,0 +1,710 @@
+{
+  "holdout_count": 30,
+  "max_new_tokens": 32,
+  "fp16_uncovered_tasks": [],
+  "mixed_fp16_layers": [
+    15
+  ],
+  "mixed_comparisons": {
+    "lost_vs_w0": [
+      "ext_h02",
+      "ext_h09",
+      "math_h06"
+    ],
+    "gained_vs_w0": [
+      "math_h07",
+      "math_h08"
+    ],
+    "recovered_vs_all_d": [
+      "math_h07",
+      "math_h08"
+    ],
+    "lost_vs_all_d": []
+  },
+  "results": {
+    "W0_fp16": {
+      "passed": 14,
+      "total": 30,
+      "by_task": {
+        "extraction": {
+          "passed": 7,
+          "total": 10
+        },
+        "json": {
+          "passed": 3,
+          "total": 10
+        },
+        "arithmetic": {
+          "passed": 4,
+          "total": 10
+        }
+      },
+      "cases": {
+        "ext_h01": {
+          "task": "extraction",
+          "expected": "06-08",
+          "text": "6-8",
+          "correct": false
+        },
+        "ext_h02": {
+          "task": "extraction",
+          "expected": "王敏",
+          "text": "王敏",
+          "correct": true
+        },
+        "ext_h03": {
+          "task": "extraction",
+          "expected": "SF602913",
+          "text": "SF602913",
+          "correct": true
+        },
+        "ext_h04": {
+          "task": "extraction",
+          "expected": "17",
+          "text": "17",
+          "correct": true
+        },
+        "ext_h05": {
+          "task": "extraction",
+          "expected": "9090",
+          "text": "The current port number is 9090.",
+          "correct": false
+        },
+        "ext_h06": {
+          "task": "extraction",
+          "expected": "17:00",
+          "text": "16:00",
+          "correct": false
+        },
+        "ext_h07": {
+          "task": "extraction",
+          "expected": "mira",
+          "text": "mira",
+          "correct": true
+        },
+        "ext_h08": {
+          "task": "extraction",
+          "expected": "杭州",
+          "text": "杭州",
+          "correct": true
+        },
+        "ext_h09": {
+          "task": "extraction",
+          "expected": "Q-314",
+          "text": "Q-314",
+          "correct": true
+        },
+        "ext_h10": {
+          "task": "extraction",
+          "expected": "KR-782",
+          "text": "KR-782",
+          "correct": true
+        },
+        "json_h01": {
+          "task": "json",
+          "expected": {
+            "state": "done"
+          },
+          "text": "{\"state\":\"done\"}",
+          "correct": true
+        },
+        "json_h02": {
+          "task": "json",
+          "expected": {
+            "product": "茶叶",
+            "available": "yes"
+          },
+          "text": "```json\n{\n  \"product\": \"茶叶\",\n  \"available\": \"yes\"\n}\n```",
+          "correct": false
+        },
+        "json_h03": {
+          "task": "json",
+          "expected": [
+            "north",
+            "south"
+          ],
+          "text": "```json\n[\"north\", \"south\"]\n```",
+          "correct": false
+        },
+        "json_h04": {
+          "task": "json",
+          "expected": {
+            "color": "green"
+          },
+          "text": "```json\n{\n  \"color\": \"green\"\n}\n```",
+          "correct": false
+        },
+        "json_h05": {
+          "task": "json",
+          "expected": {
+            "city": "东京",
+            "country": "日本"
+          },
+          "text": "{\n  \"city\": \"东京\",\n  \"country\": \"日本\"\n}",
+          "correct": true
+        },
+        "json_h06": {
+          "task": "json",
+          "expected": {
+            "queue": "jobs",
+            "mode": "fifo"
+          },
+          "text": "{\"queue\":\"jobs\",\"mode\":\"fifo\"}",
+          "correct": true
+        },
+        "json_h07": {
+          "task": "json",
+          "expected": {
+            "user": "lin",
+            "role": "viewer"
+          },
+          "text": "```json\n{\n  \"user\": \"lin\",\n  \"role\": \"viewer\"\n}\n```",
+          "correct": false
+        },
+        "json_h08": {
+          "task": "json",
+          "expected": [
+            "amber"
+          ],
+          "text": "```json\n[\"amber\"]\n```",
+          "correct": false
+        },
+        "json_h09": {
+          "task": "json",
+          "expected": {
+            "code": "X2",
+            "reason": "timeout"
+          },
+          "text": "```json\n{\n  \"code\": \"X2\",\n  \"reason\": \"timeout\"\n}\n```",
+          "correct": false
+        },
+        "json_h10": {
+          "task": "json",
+          "expected": {
+            "event": "launch",
+            "day": "Friday"
+          },
+          "text": "```json\n{\n  \"event\": \"launch\",\n  \"day\": \"Friday\"\n}\n```",
+          "correct": false
+        },
+        "math_h01": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "15",
+          "correct": true
+        },
+        "math_h02": {
+          "task": "arithmetic",
+          "expected": "7",
+          "text": "27",
+          "correct": false
+        },
+        "math_h03": {
+          "task": "arithmetic",
+          "expected": "35",
+          "text": "35",
+          "correct": true
+        },
+        "math_h04": {
+          "task": "arithmetic",
+          "expected": "9",
+          "text": "9",
+          "correct": true
+        },
+        "math_h05": {
+          "task": "arithmetic",
+          "expected": "22",
+          "text": "15",
+          "correct": false
+        },
+        "math_h06": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "15",
+          "correct": true
+        },
+        "math_h07": {
+          "task": "arithmetic",
+          "expected": "12",
+          "text": "You have 12 stickers left.",
+          "correct": false
+        },
+        "math_h08": {
+          "task": "arithmetic",
+          "expected": "6",
+          "text": "7",
+          "correct": false
+        },
+        "math_h09": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "17",
+          "correct": false
+        },
+        "math_h10": {
+          "task": "arithmetic",
+          "expected": "19",
+          "text": "8",
+          "correct": false
+        }
+      },
+      "json_content_passed_after_optional_fence_removal": 10
+    },
+    "D_all_u4": {
+      "passed": 11,
+      "total": 30,
+      "by_task": {
+        "extraction": {
+          "passed": 5,
+          "total": 10
+        },
+        "json": {
+          "passed": 3,
+          "total": 10
+        },
+        "arithmetic": {
+          "passed": 3,
+          "total": 10
+        }
+      },
+      "cases": {
+        "ext_h01": {
+          "task": "extraction",
+          "expected": "06-08",
+          "text": "6-8",
+          "correct": false
+        },
+        "ext_h02": {
+          "task": "extraction",
+          "expected": "王敏",
+          "text": "陈楠",
+          "correct": false
+        },
+        "ext_h03": {
+          "task": "extraction",
+          "expected": "SF602913",
+          "text": "SF602913",
+          "correct": true
+        },
+        "ext_h04": {
+          "task": "extraction",
+          "expected": "17",
+          "text": "17",
+          "correct": true
+        },
+        "ext_h05": {
+          "task": "extraction",
+          "expected": "9090",
+          "text": "The current port number is 9090.",
+          "correct": false
+        },
+        "ext_h06": {
+          "task": "extraction",
+          "expected": "17:00",
+          "text": "16:00",
+          "correct": false
+        },
+        "ext_h07": {
+          "task": "extraction",
+          "expected": "mira",
+          "text": "mira",
+          "correct": true
+        },
+        "ext_h08": {
+          "task": "extraction",
+          "expected": "杭州",
+          "text": "杭州",
+          "correct": true
+        },
+        "ext_h09": {
+          "task": "extraction",
+          "expected": "Q-314",
+          "text": "Q-198 Q-314",
+          "correct": false
+        },
+        "ext_h10": {
+          "task": "extraction",
+          "expected": "KR-782",
+          "text": "KR-782",
+          "correct": true
+        },
+        "json_h01": {
+          "task": "json",
+          "expected": {
+            "state": "done"
+          },
+          "text": "{\"state\":\"done\"}",
+          "correct": true
+        },
+        "json_h02": {
+          "task": "json",
+          "expected": {
+            "product": "茶叶",
+            "available": "yes"
+          },
+          "text": "```json\n{\n  \"product\": \"茶叶\",\n  \"available\": \"yes\"\n}\n```",
+          "correct": false
+        },
+        "json_h03": {
+          "task": "json",
+          "expected": [
+            "north",
+            "south"
+          ],
+          "text": "```json\n[\"north\", \"south\"]\n```",
+          "correct": false
+        },
+        "json_h04": {
+          "task": "json",
+          "expected": {
+            "color": "green"
+          },
+          "text": "```json\n{\n  \"color\": \"green\"\n}\n```",
+          "correct": false
+        },
+        "json_h05": {
+          "task": "json",
+          "expected": {
+            "city": "东京",
+            "country": "日本"
+          },
+          "text": "{\n  \"city\": \"东京\",\n  \"country\": \"日本\"\n}",
+          "correct": true
+        },
+        "json_h06": {
+          "task": "json",
+          "expected": {
+            "queue": "jobs",
+            "mode": "fifo"
+          },
+          "text": "{\"queue\":\"jobs\",\"mode\":\"fifo\"}",
+          "correct": true
+        },
+        "json_h07": {
+          "task": "json",
+          "expected": {
+            "user": "lin",
+            "role": "viewer"
+          },
+          "text": "```json\n{\n  \"user\": \"lin\",\n  \"role\": \"viewer\"\n}\n```",
+          "correct": false
+        },
+        "json_h08": {
+          "task": "json",
+          "expected": [
+            "amber"
+          ],
+          "text": "```json\n[\"amber\"]\n```",
+          "correct": false
+        },
+        "json_h09": {
+          "task": "json",
+          "expected": {
+            "code": "X2",
+            "reason": "timeout"
+          },
+          "text": "```json\n{\n  \"code\": \"X2\",\n  \"reason\": \"timeout\"\n}\n```",
+          "correct": false
+        },
+        "json_h10": {
+          "task": "json",
+          "expected": {
+            "event": "launch",
+            "day": "Friday"
+          },
+          "text": "```json\n{\n  \"event\": \"launch\",\n  \"day\": \"Friday\"\n}\n```",
+          "correct": false
+        },
+        "math_h01": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "15",
+          "correct": true
+        },
+        "math_h02": {
+          "task": "arithmetic",
+          "expected": "7",
+          "text": "16 减去 9 等于 7。",
+          "correct": false
+        },
+        "math_h03": {
+          "task": "arithmetic",
+          "expected": "35",
+          "text": "35",
+          "correct": true
+        },
+        "math_h04": {
+          "task": "arithmetic",
+          "expected": "9",
+          "text": "9",
+          "correct": true
+        },
+        "math_h05": {
+          "task": "arithmetic",
+          "expected": "22",
+          "text": "15",
+          "correct": false
+        },
+        "math_h06": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "18",
+          "correct": false
+        },
+        "math_h07": {
+          "task": "arithmetic",
+          "expected": "12",
+          "text": "You have 12 stickers left.",
+          "correct": false
+        },
+        "math_h08": {
+          "task": "arithmetic",
+          "expected": "6",
+          "text": "7",
+          "correct": false
+        },
+        "math_h09": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "14 - 7 + 6 = 11",
+          "correct": false
+        },
+        "math_h10": {
+          "task": "arithmetic",
+          "expected": "19",
+          "text": "1",
+          "correct": false
+        }
+      },
+      "json_content_passed_after_optional_fence_removal": 10
+    },
+    "D_restore_15": {
+      "passed": 13,
+      "total": 30,
+      "by_task": {
+        "extraction": {
+          "passed": 5,
+          "total": 10
+        },
+        "json": {
+          "passed": 3,
+          "total": 10
+        },
+        "arithmetic": {
+          "passed": 5,
+          "total": 10
+        }
+      },
+      "cases": {
+        "ext_h01": {
+          "task": "extraction",
+          "expected": "06-08",
+          "text": "6-8",
+          "correct": false
+        },
+        "ext_h02": {
+          "task": "extraction",
+          "expected": "王敏",
+          "text": "陈楠",
+          "correct": false
+        },
+        "ext_h03": {
+          "task": "extraction",
+          "expected": "SF602913",
+          "text": "SF602913",
+          "correct": true
+        },
+        "ext_h04": {
+          "task": "extraction",
+          "expected": "17",
+          "text": "17",
+          "correct": true
+        },
+        "ext_h05": {
+          "task": "extraction",
+          "expected": "9090",
+          "text": "The current port number is 9090.",
+          "correct": false
+        },
+        "ext_h06": {
+          "task": "extraction",
+          "expected": "17:00",
+          "text": "16:00",
+          "correct": false
+        },
+        "ext_h07": {
+          "task": "extraction",
+          "expected": "mira",
+          "text": "mira",
+          "correct": true
+        },
+        "ext_h08": {
+          "task": "extraction",
+          "expected": "杭州",
+          "text": "杭州",
+          "correct": true
+        },
+        "ext_h09": {
+          "task": "extraction",
+          "expected": "Q-314",
+          "text": "Q-198",
+          "correct": false
+        },
+        "ext_h10": {
+          "task": "extraction",
+          "expected": "KR-782",
+          "text": "KR-782",
+          "correct": true
+        },
+        "json_h01": {
+          "task": "json",
+          "expected": {
+            "state": "done"
+          },
+          "text": "{\"state\":\"done\"}",
+          "correct": true
+        },
+        "json_h02": {
+          "task": "json",
+          "expected": {
+            "product": "茶叶",
+            "available": "yes"
+          },
+          "text": "```json\n{\n  \"product\": \"茶叶\",\n  \"available\": \"yes\"\n}\n```",
+          "correct": false
+        },
+        "json_h03": {
+          "task": "json",
+          "expected": [
+            "north",
+            "south"
+          ],
+          "text": "```json\n[\"north\", \"south\"]\n```",
+          "correct": false
+        },
+        "json_h04": {
+          "task": "json",
+          "expected": {
+            "color": "green"
+          },
+          "text": "```json\n{\n  \"color\": \"green\"\n}\n```",
+          "correct": false
+        },
+        "json_h05": {
+          "task": "json",
+          "expected": {
+            "city": "东京",
+            "country": "日本"
+          },
+          "text": "{\n  \"city\": \"东京\",\n  \"country\": \"日本\"\n}",
+          "correct": true
+        },
+        "json_h06": {
+          "task": "json",
+          "expected": {
+            "queue": "jobs",
+            "mode": "fifo"
+          },
+          "text": "{\"queue\":\"jobs\",\"mode\":\"fifo\"}",
+          "correct": true
+        },
+        "json_h07": {
+          "task": "json",
+          "expected": {
+            "user": "lin",
+            "role": "viewer"
+          },
+          "text": "```json\n{\n  \"user\": \"lin\",\n  \"role\": \"viewer\"\n}\n```",
+          "correct": false
+        },
+        "json_h08": {
+          "task": "json",
+          "expected": [
+            "amber"
+          ],
+          "text": "```json\n[\"amber\"]\n```",
+          "correct": false
+        },
+        "json_h09": {
+          "task": "json",
+          "expected": {
+            "code": "X2",
+            "reason": "timeout"
+          },
+          "text": "```json\n{\n  \"code\": \"X2\",\n  \"reason\": \"timeout\"\n}\n```",
+          "correct": false
+        },
+        "json_h10": {
+          "task": "json",
+          "expected": {
+            "event": "launch",
+            "day": "Friday"
+          },
+          "text": "```json\n{\n  \"event\": \"launch\",\n  \"day\": \"Friday\"\n}\n```",
+          "correct": false
+        },
+        "math_h01": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "15",
+          "correct": true
+        },
+        "math_h02": {
+          "task": "arithmetic",
+          "expected": "7",
+          "text": "16 减去 9 等于 7。",
+          "correct": false
+        },
+        "math_h03": {
+          "task": "arithmetic",
+          "expected": "35",
+          "text": "35",
+          "correct": true
+        },
+        "math_h04": {
+          "task": "arithmetic",
+          "expected": "9",
+          "text": "9",
+          "correct": true
+        },
+        "math_h05": {
+          "task": "arithmetic",
+          "expected": "22",
+          "text": "15",
+          "correct": false
+        },
+        "math_h06": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "18",
+          "correct": false
+        },
+        "math_h07": {
+          "task": "arithmetic",
+          "expected": "12",
+          "text": "12",
+          "correct": true
+        },
+        "math_h08": {
+          "task": "arithmetic",
+          "expected": "6",
+          "text": "6",
+          "correct": true
+        },
+        "math_h09": {
+          "task": "arithmetic",
+          "expected": "15",
+          "text": "14 - 7 + 6 = 11",
+          "correct": false
+        },
+        "math_h10": {
+          "task": "arithmetic",
+          "expected": "19",
+          "text": "1",
+          "correct": false
+        }
+      },
+      "json_content_passed_after_optional_fence_removal": 10
+    }
+  }
+}

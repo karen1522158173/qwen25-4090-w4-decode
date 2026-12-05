@@ -1,0 +1,37 @@
+{
+  "service_median_of_three": {
+    "w2": {
+      "output_throughput": 653.9414431453887,
+      "median_itl_ms": 1.4725900255143642,
+      "median_ttft_ms": 8.379761944524944,
+      "median_tpot_ms": 1.4708434913571424,
+      "p95_itl_ms": 1.5578352147713304,
+      "p95_ttft_ms": 10.964242694899438,
+      "p95_tpot_ms": 1.4731773369630257
+    },
+    "w3": {
+      "output_throughput": 663.6312854676947,
+      "median_itl_ms": 1.4457489596679807,
+      "median_ttft_ms": 8.656762074679136,
+      "median_tpot_ms": 1.444367666208134,
+      "p95_itl_ms": 1.5344881103374064,
+      "p95_ttft_ms": 12.655249121598898,
+      "p95_tpot_ms": 1.4498791866385796
+    },
+    "fp16": {
+      "output_throughput": 569.8574768863467,
+      "median_itl_ms": 1.6956179169937968,
+      "median_ttft_ms": 8.942218963056803,
+      "median_tpot_ms": 1.6930837791017073,
+      "p95_itl_ms": 1.8092589685693383,
+      "p95_ttft_ms": 13.294599344953893,
+      "p95_tpot_ms": 1.695221190993476
+    }
+  },
+  "throughput_improvement_pct": 1.4817599379692181,
+  "fp16_payload_mib": 299.25,
+  "u4_payload_mib": 84.1640625,
+  "payload_reduction_pct": 71.875,
+  "rotation_latency_reduction_pct": 16.788005222524973,
+  "method": "Payload = archived per-layer bytes \u00d7 count of selected layers. Serving = median of per-run metrics. Rotation = 1 - W3.p50 / W2_plus_silu.p50."
+}

@@ -1,0 +1,71 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "recipe": "D",
+  "u4_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "u4_payload_mib": 84.164,
+  "check_samples_per_layer": 4,
+  "max_abs_by_layer": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "22": 0.0,
+    "23": 0.0
+  },
+  "max_abs_w3_vs_w2_plus_silu": 0.0,
+  "w2_plus_silu": {
+    "p50_us_per_rotation": 140.928,
+    "p95_us_per_rotation": 141.013,
+    "p50_mean_us_per_layer": 7.829,
+    "p95_mean_us_per_layer": 7.834,
+    "p50_runs_us_per_rotation": [
+      140.757,
+      140.928,
+      140.928
+    ]
+  },
+  "w3_fused": {
+    "p50_us_per_rotation": 117.269,
+    "p95_us_per_rotation": 117.717,
+    "p50_mean_us_per_layer": 6.515,
+    "p95_mean_us_per_layer": 6.54,
+    "p50_runs_us_per_rotation": [
+      117.248,
+      119.339,
+      117.269
+    ]
+  },
+  "saved_us_per_rotation_p50": 23.659,
+  "w2_plus_silu_over_w3_p50": 1.202
+}

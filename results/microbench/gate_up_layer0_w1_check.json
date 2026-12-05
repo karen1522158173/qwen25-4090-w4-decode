@@ -1,0 +1,30 @@
+{
+  "weight_file": "artifacts/gate_up_layer0_u4_g128.safetensors",
+  "tensor_shapes": {
+    "q4b_wgt": [
+      9728,
+      7,
+      64
+    ],
+    "scales": [
+      9728,
+      7,
+      1
+    ],
+    "bases": [
+      9728,
+      7,
+      1
+    ]
+  },
+  "fp16_weight_bytes": 17432576,
+  "u4_payload_bytes": 4902912,
+  "pack_roundtrip_exact": true,
+  "dequant_fp32_bitwise_equal": true,
+  "input_samples_m1": 16,
+  "cosine_mean": 0.9946545958518982,
+  "cosine_min": 0.9944216012954712,
+  "cosine_min_ge_0_98": true,
+  "relative_l2": 0.10382871329784393,
+  "max_abs_error": 0.5234375
+}

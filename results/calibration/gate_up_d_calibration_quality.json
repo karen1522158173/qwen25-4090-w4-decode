@@ -1,0 +1,245 @@
+{
+  "calibration_prompts": 16,
+  "prefill_tokens_layer0": 803,
+  "decode_tokens_layer0": 302,
+  "phase_weights": {
+    "prefill": 0.5,
+    "decode": 0.5
+  },
+  "activation_stats_file": "artifacts/gate_up_calibration_m2.safetensors",
+  "d_weight_file": "artifacts/gate_up_24layers_u4_zp_calibrated_g128.safetensors",
+  "calibration": {
+    "groups_by_choice": {
+      "B_original": 254261,
+      "clip_0.98": 182167,
+      "clip_0.95": 379293,
+      "clip_0.90": 818583
+    },
+    "b_weighted_error": 1393.2835102081299,
+    "d_weighted_error": 1129.6719198226929,
+    "weighted_error_reduction_pct": 18.92016868455283,
+    "native_vs_w2_fp16_bit_mismatches": 107
+  },
+  "regression_results": {
+    "B_zp_raw": {
+      "prefill_top1_matches": 2,
+      "decode_top1_matches": 63,
+      "decode_steps_compared": 64,
+      "greedy_exact_cases": 1,
+      "cases": [
+        {
+          "case": "arithmetic",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.7439436912536621,
+            "max_abs_logit_diff": 9.93603515625
+          },
+          "decode_fixed_history": {
+            "steps": 13,
+            "top1_matches": 12,
+            "mean_cosine": 0.9750478267669678,
+            "max_abs_logit_diff": 5.41845703125
+          },
+          "greedy_tokens_exact": false,
+          "text": "18 * 7 - 5 = 127"
+        },
+        {
+          "case": "extraction",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 0,
+            "mean_cosine": 0.9382656812667847,
+            "max_abs_logit_diff": 4.16552734375
+          },
+          "decode_fixed_history": {
+            "steps": 3,
+            "top1_matches": 3,
+            "mean_cosine": 0.9348903298377991,
+            "max_abs_logit_diff": 5.7763671875
+          },
+          "greedy_tokens_exact": false,
+          "text": "会议从周二上午改到周五下午三点。"
+        },
+        {
+          "case": "translation",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.9856792688369751,
+            "max_abs_logit_diff": 3.6396484375
+          },
+          "decode_fixed_history": {
+            "steps": 11,
+            "top1_matches": 11,
+            "mean_cosine": 0.9849651455879211,
+            "max_abs_logit_diff": 4.3037109375
+          },
+          "greedy_tokens_exact": true,
+          "text": "The results of the experiment need to be repeatedly verified."
+        },
+        {
+          "case": "json",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 0,
+            "mean_cosine": 0.9107576012611389,
+            "max_abs_logit_diff": 7.31640625
+          },
+          "decode_fixed_history": {
+            "steps": 16,
+            "top1_matches": 16,
+            "mean_cosine": 0.965621292591095,
+            "max_abs_logit_diff": 7.220703125
+          },
+          "greedy_tokens_exact": false,
+          "text": "```json\n{\n  \"city\": \"上海\",\n  \"country\": \"中国\"\n}\n```"
+        },
+        {
+          "case": "summary",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 0,
+            "mean_cosine": 0.9789817929267883,
+            "max_abs_logit_diff": 3.11865234375
+          },
+          "decode_fixed_history": {
+            "steps": 20,
+            "top1_matches": 20,
+            "mean_cosine": 0.9785612225532532,
+            "max_abs_logit_diff": 3.9923095703125
+          },
+          "greedy_tokens_exact": false,
+          "text": "实验室使用原模型进行多次测量，然后更换推理算子，重复三次后所有测量都显示延迟下降。"
+        },
+        {
+          "case": "english",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 0,
+            "mean_cosine": 0.929718017578125,
+            "max_abs_logit_diff": 4.91943359375
+          },
+          "decode_fixed_history": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.956439733505249,
+            "max_abs_logit_diff": 5.1708984375
+          },
+          "greedy_tokens_exact": false,
+          "text": "10"
+        }
+      ]
+    },
+    "D_zp_activation_clipped": {
+      "prefill_top1_matches": 5,
+      "decode_top1_matches": 58,
+      "decode_steps_compared": 64,
+      "greedy_exact_cases": 3,
+      "cases": [
+        {
+          "case": "arithmetic",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.7425956726074219,
+            "max_abs_logit_diff": 11.115234375
+          },
+          "decode_fixed_history": {
+            "steps": 13,
+            "top1_matches": 11,
+            "mean_cosine": 0.969383180141449,
+            "max_abs_logit_diff": 8.63671875
+          },
+          "greedy_tokens_exact": false,
+          "text": "18 × 7 - 5 = 129"
+        },
+        {
+          "case": "extraction",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 0,
+            "mean_cosine": 0.9713824987411499,
+            "max_abs_logit_diff": 3.2333984375
+          },
+          "decode_fixed_history": {
+            "steps": 3,
+            "top1_matches": 3,
+            "mean_cosine": 0.949565589427948,
+            "max_abs_logit_diff": 5.0693359375
+          },
+          "greedy_tokens_exact": false,
+          "text": "会议从周二上午改到周五下午三点。"
+        },
+        {
+          "case": "translation",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.9897482395172119,
+            "max_abs_logit_diff": 2.9755859375
+          },
+          "decode_fixed_history": {
+            "steps": 11,
+            "top1_matches": 11,
+            "mean_cosine": 0.9878623485565186,
+            "max_abs_logit_diff": 3.4873046875
+          },
+          "greedy_tokens_exact": true,
+          "text": "The results of the experiment need to be repeatedly verified."
+        },
+        {
+          "case": "json",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.9440117478370667,
+            "max_abs_logit_diff": 5.43896484375
+          },
+          "decode_fixed_history": {
+            "steps": 16,
+            "top1_matches": 16,
+            "mean_cosine": 0.9705578088760376,
+            "max_abs_logit_diff": 5.39208984375
+          },
+          "greedy_tokens_exact": true,
+          "text": "{\n  \"city\": \"上海\",\n  \"country\": \"中国\"\n}"
+        },
+        {
+          "case": "summary",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.982162356376648,
+            "max_abs_logit_diff": 2.6361007690429688
+          },
+          "decode_fixed_history": {
+            "steps": 20,
+            "top1_matches": 16,
+            "mean_cosine": 0.9817823171615601,
+            "max_abs_logit_diff": 3.546875
+          },
+          "greedy_tokens_exact": false,
+          "text": "经过多次实验，原模型的延迟显著降低。"
+        },
+        {
+          "case": "english",
+          "prefill": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.9622077941894531,
+            "max_abs_logit_diff": 4.23046875
+          },
+          "decode_fixed_history": {
+            "steps": 1,
+            "top1_matches": 1,
+            "mean_cosine": 0.9540722370147705,
+            "max_abs_logit_diff": 4.97802734375
+          },
+          "greedy_tokens_exact": true,
+          "text": "7"
+        }
+      ]
+    }
+  }
+}

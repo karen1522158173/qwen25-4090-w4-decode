@@ -1,0 +1,16 @@
+*.safetensors
+*.safetensors.tmp
+*.nsys-rep
+*.sqlite
+*.pt.trace.json.gz
+*.log
+__pycache__/
+*.py[cod]
+.venv*/
+*.egg-info/
+artifacts/
+runs/
+models/
+.env
+dist/
+build/

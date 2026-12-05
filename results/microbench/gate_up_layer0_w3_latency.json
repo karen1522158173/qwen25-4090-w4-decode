@@ -1,0 +1,26 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "recipe": "D",
+  "layer": 0,
+  "input_shape": [
+    1,
+    896
+  ],
+  "output_shape": [
+    1,
+    4864
+  ],
+  "check_samples": 16,
+  "round_silu_before_multiply": true,
+  "max_abs_w3_vs_w2_plus_silu": 0.0,
+  "w2_plus_silu": {
+    "p50_mean_us_per_call": 7.211,
+    "p95_mean_us_per_call": 7.253
+  },
+  "w3_fused": {
+    "p50_mean_us_per_call": 5.803,
+    "p95_mean_us_per_call": 5.845
+  },
+  "saved_us_p50": 1.408,
+  "w2_plus_silu_over_w3_p50": 1.243
+}
